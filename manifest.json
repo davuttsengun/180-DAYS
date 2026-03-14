@@ -1,0 +1,17 @@
+{
+  "name": "Şafak Defteri",
+  "short_name": "Şafak",
+  "description": "Asker yolu gözleyenler için dijital günlük ve şafak sayar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff5f5",
+  "theme_color": "#fb7185",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2589/2589175.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

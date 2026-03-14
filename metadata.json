@@ -1,0 +1,5 @@
+{
+  "name": "180 Days of Love",
+  "description": "A romantic countdown app for couples separated by distance or military service.",
+  "requestFramePermissions": ["camera", "microphone", "notifications"]
+}
